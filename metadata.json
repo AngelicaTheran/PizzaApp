@@ -1,0 +1,7 @@
+{
+  "name": "PizzApp: Sistema Operativo para Pizzerías",
+  "description": "Un sistema integral de gestión en tiempo real para pizzerías con acceso basado en roles para Administradores, Meseros y Cocineros, seguimiento de inventario con deducción de recetas y análisis financiero.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
